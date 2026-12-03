@@ -13,5 +13,4 @@ test("GET to /api/v1/status should return 200", async () => {
   expect(responseBody.dependencies.database.max_connections).toEqual(100);
 
   expect(responseBody.dependencies.database.opened_connections).toEqual(1);
-  // Em ambiente de desenvolvimento o valor 1 nesse teste é importante. Diferente de rodar o projeto em ambiente de produção onde um valor >= 1 deva ser esperado nesse teste, em ambiente de produção o valor 1 deve ser o testado pois caso, seja maior podem estar ocorrendo vazamento de conexões com o banco, ou conexões não fechadas.
 });
